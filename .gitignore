@@ -1,0 +1,8 @@
+.vs/
+**/bin/
+**/obj/
+.vscode/
+*.user
+*.suo
+*.bak
+artifacts/
