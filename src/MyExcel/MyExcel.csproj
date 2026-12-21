@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MyExcel</AssemblyName>
+    <RootNamespace>MyExcel</RootNamespace>
+    <Version>0.1.0</Version>
+    <Authors>MyExcel Community</Authors>
+    <Description>A lightweight Windows spreadsheet workspace with XLSX editing and optional Excel VBA integration.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+  </ItemGroup>
+</Project>
